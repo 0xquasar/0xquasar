@@ -23,10 +23,13 @@
 
 ## 📡 Sinyal
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=0xquasar&show_icons=true&include_all_commits=true&count_private=true&hide_title=true&theme=tokyonight&bg_color=0D1117&hide_border=true&icon_color=818CF8&text_color=CBD5E1" height="150" alt="GitHub istatistikleri" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=0xquasar&layout=compact&langs_count=6&theme=tokyonight&bg_color=0D1117&hide_border=true&text_color=CBD5E1" height="150" alt="En çok kullanılan diller" />
-</div>
+```yaml
+kimlik:    0xquasar
+konum:     derin uzay
+durum:     kod yazıyor
+yakıt:     merak
+parlaklık: ██████████ %100
+```
 
 <br />
 
